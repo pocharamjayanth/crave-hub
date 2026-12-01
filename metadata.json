@@ -1,0 +1,6 @@
+{
+  "name": "CraveHub",
+  "description": "Hyperlocal Bengaluru food delivery, live Google Maps order tracking, PostgreSQL-backed ordering, and an AI Places & Routes concierge.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

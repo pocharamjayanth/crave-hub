@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>CraveHub</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary-fixed":"#ffdbc8","tertiary-fixed":"#ffdad6","error-container":"#ffdad6","on-secondary-fixed":"#002109","on-primary-fixed-variant":"#733500","secondary-container":"#7cf994","on-tertiary-fixed-variant":"#93000b","on-tertiary-fixed":"#410002","primary-fixed-dim":"#ffb689","secondary":"#006e2d","on-secondary":"#ffffff","tertiary-fixed-dim":"#ffb4ab","on-secondary-fixed-variant":"#005320","background":"#faf8ff","surface-container-highest":"#dae2fd","surface-bright":"#faf8ff","inverse-primary":"#ffb689","surface-dim":"#d2d9f4","on-primary-fixed":"#311300","on-primary-container":"#5e2a00","on-surface":"#131b2e","surface-container-high":"#e2e7ff","surface-container":"#eaedff","on-primary":"#ffffff","on-tertiary":"#ffffff","primary-container":"#fc8019","error":"#ba1a1a","on-background":"#131b2e","on-error":"#ffffff","surface-variant":"#dae2fd","inverse-surface":"#283044","primary":"#984800","tertiary":"#bf0715","secondary-fixed-dim":"#62df7d","on-surface-variant":"#574236","surface-tint":"#984800","surface-container-lowest":"#ffffff","outline":"#8b7264","tertiary-container":"#ff7a6e","secondary-fixed":"#7ffc97","surface":"#faf8ff","on-secondary-container":"#007230","surface-container-low":"#f2f3ff","on-tertiary-container":"#790007","on-error-container":"#93000a","outline-variant":"#dec1b0","inverse-on-surface":"#eef0ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.375rem","margin":"1rem","space-xl":"1.25rem","space-4xl":"3rem","space-sm":"0.5rem","space-md":"0.75rem","gutter":"1rem","space-3xl":"2rem","margin-expanded":"1.5rem","space-2xl":"1.5rem","gutter-compact":"0.75rem","space-lg":"1rem","space-2xs":"0.25rem"},"fontFamily":{"price-lg":["Inter"],"body-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-lg":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"price-md":["Inter"],"body-md":["Plus Jakarta Sans"],"badge":["Inter"],"label-sm":["Inter"],"headline-md":["Plus Jakarta Sans"]},"fontSize":{"price-lg":["20px",{"lineHeight":"24px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"30px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["17px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"600"}],"price-md":["15px",{"lineHeight":"18px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"badge":["10px",{"lineHeight":"12px","letterSpacing":"0.06em","fontWeight":"800"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"26px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.06)]"><div class="h-20 max-w-7xl mx-auto px-margin-expanded flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-xl shrink-0"><a class="flex items-center gap-space-xs group" data-path="explore" href="#"><div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center shadow-md shadow-primary-container/20 group-hover:scale-105 transition-transform"><span class="material-symbols-outlined text-on-primary text-[24px]">lunch_dining</span></div><span class="font-headline-lg text-headline-lg tracking-tight text-on-surface font-extrabold">Crave<span class="text-primary-container">Hub</span></span></a><div class="hidden xl:flex items-center gap-space-xs pl-space-lg border-l border-outline-variant/30"><span class="material-symbols-outlined text-primary-container text-[20px]">location_on</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Deliver to</span><div class="flex items-center gap-space-2xs cursor-pointer group"><span class="font-label-md text-label-md text-on-surface font-semibold truncate max-w-[170px]">Koramangala 5th Block</span><span class="material-symbols-outlined text-on-surface-variant text-[16px] group-hover:text-primary transition-colors">expand_more</span></div></div></div></div><div class="flex-1 max-w-xl mx-auto hidden lg:block"><div class="relative flex items-center"><div class="absolute left-space-md flex items-center pointer-events-none text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">search</span></div><input class="w-full h-11 pl-11 pr-20 bg-surface-container-low rounded-full font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container/30 transition-all" placeholder="Search for restaurant, cuisine or a dish..." type="text"/><div class="absolute right-space-sm flex items-center gap-space-2xs px-space-xs py-space-2xs rounded bg-surface-container-highest/60 text-on-surface-variant"><span class="font-label-sm text-label-sm font-semibold">⌘K</span></div></div></div><div class="flex items-center gap-space-xl shrink-0"><nav class="flex items-center gap-space-lg" data-active-classes="text-primary-container font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-space-xs" data-path="offers" href="#"><span class="relative flex items-center"><span class="material-symbols-outlined text-[20px] text-tertiary">local_offer</span><span class="absolute -top-2 -right-3 px-1 py-0.5 rounded-full bg-tertiary text-on-tertiary font-badge text-badge uppercase">New</span></span><span>Offers</span></a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="help" href="#">Help &amp; Support</a></nav><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm bg-primary-container text-on-primary px-space-lg py-2.5 rounded-full shadow-md shadow-primary-container/25 hover:bg-on-primary-container transition-all group" data-path="cart" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><div class="flex items-center gap-space-xs font-label-md text-label-md font-bold"><span>2 Items</span><span class="w-1 h-1 rounded-full bg-on-primary/60"></span><span class="font-price-md text-price-md">₹672</span></div></a><div class="flex items-center gap-space-xs pl-space-xs"><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center cursor-pointer shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></div></header><main class="w-full pt-20 bg-surface flex-1"><div class="flex flex-col w-full">
+<div class="w-full bg-surface-container-low py-space-xs px-margin-expanded hidden lg:flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Live Telemetry Active</span>
+<span class="text-outline-variant">•</span>
+<span>GPS signal strong</span>
+<span class="text-outline-variant">•</span>
+<span>Updated 4 seconds ago</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Live Order ID: <span class="text-on-surface font-mono font-bold">#SW-89421</span></span>
+<span class="bg-surface-container-highest px-space-xs py-0.5 rounded text-on-surface text-[11px] font-bold">ESTIMATED 01:08 PM</span>
+</div>
+</div>
+<div class="w-full max-w-[1520px] mx-auto px-margin md:px-margin-expanded py-space-md">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- MAP SECTION (60% on desktop) -->
+<section class="lg:col-span-7 xl:col-span-7 sticky top-24 self-start">
+<div class="relative w-full h-[620px] xl:h-[760px] rounded-2xl overflow-hidden shadow-xl bg-surface-container-high">
+<!-- Static Map Base with location metadata -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center brightness-[0.98] contrast-[1.02]" data-alt="Top down overhead high contrast cartography map of Koramangala Bengaluru city streets with soft green parks, crisp urban blocks, subtle warm road routes in clean vector style bathed in sunny daylight" data-location="Koramangala 5th Block, Bengaluru, India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1dmKGCNhB_dKXRHSJq8bGUHf17M2EB-4UXVuCEw2y4vHTh_acrAKqxLJls-8hrlxUWa36jh44QiqR-qQ_IucCy3XY1H_AnOC5nVlDi0N6vzNu2pP-xtV55Rprg3BLcEQPhV4-ueXdODYJuGpMcc4ROP_AcTC1wlIN9QNP5cpwDJ9YEt7hlGOFGeON-FGh5B779O5b6HwBFcJ9nykQP3PrFJeT-KPoCksn0xgQjn0')"></div>
+<!-- Stylized Map Canvas Overlay with animated route and rider -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" fill="none" preserveaspectratio="none" viewbox="0 0 800 760">
+<!-- Road Route Path (Glow & Main Polyline) -->
+<path d="M 170 180 Q 250 190 320 270 T 420 380 Q 480 430 520 520 T 630 620" id="delivery-route-glow" opacity="0.25" stroke="#fc8019" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"></path>
+<path class="animate-pulse" d="M 170 180 Q 250 190 320 270 T 420 380 Q 480 430 520 520 T 630 620" id="delivery-route" stroke="#fc8019" stroke-dasharray="10 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"></path>
+<!-- Completed Path in Bright Emerald -->
+<path d="M 170 180 Q 250 190 320 270 T 420 380" stroke="#006e2d" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path>
+<!-- Radar ripple at destination -->
+<circle class="animate-ping" cx="630" cy="620" fill="#7cf994" opacity="0.3" r="30" style="transform-origin: 630px 620px; animation-duration: 2.5s;"></circle>
+<circle cx="630" cy="620" fill="#006e2d" opacity="0.2" r="16"></circle>
+</svg>
+<!-- Restaurant Pin (Meghana Foods) -->
+<div class="absolute top-[148px] left-[138px] flex flex-col items-center group cursor-pointer z-20">
+<div class="bg-surface-container-lowest text-on-surface px-space-xs py-1 rounded shadow-md text-center mb-1 transition-transform group-hover:scale-105">
+<span class="font-label-sm text-label-sm font-bold block text-primary-container leading-none">Meghana Foods</span>
+<span class="text-[10px] text-on-surface-variant font-medium">Order Picked Up</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-lg shadow-primary-container/40">
+<span class="material-symbols-outlined text-[20px]">restaurant</span>
+</div>
+</div>
+<!-- Customer Destination Pin (Koramangala 5th Block) -->
+<div class="absolute top-[580px] left-[596px] flex flex-col items-center group cursor-pointer z-20">
+<div class="bg-surface-container-lowest text-on-surface px-space-xs py-1 rounded shadow-md text-center mb-1 transition-transform group-hover:scale-105">
+<span class="font-label-sm text-label-sm font-bold block text-secondary leading-none">Your Doorstep</span>
+<span class="text-[10px] text-on-surface-variant font-medium">Prestige Acropolis</span>
+</div>
+<div class="w-11 h-11 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-lg shadow-secondary/40">
+<span class="material-symbols-outlined text-[22px]">home</span>
+</div>
+</div>
+<!-- Animated Rider Marker on the Route -->
+<div class="absolute top-[355px] left-[395px] flex flex-col items-center z-30 transition-all duration-700">
+<!-- Dynamic Tooltip Badge -->
+<div class="bg-inverse-surface text-inverse-on-surface px-space-sm py-1.5 rounded-full shadow-xl flex items-center gap-space-xs mb-2 border border-surface-container-highest/20 animate-bounce">
+<span class="inline-block w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm font-semibold tracking-tight whitespace-nowrap">14 mins away <span class="text-inverse-on-surface/70 font-normal">(Navigating 5th Block)</span></span>
+</div>
+<!-- Bike Icon Badge -->
+<div class="relative w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-2xl ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-[24px]">two_wheeler</span>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-secondary flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined text-[10px]">navigation</span>
+</span>
+</div>
+</div>
+<!-- Floating Map Top ETA Header -->
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between pointer-events-none z-30">
+<div class="pointer-events-auto bg-surface-container-lowest/95 backdrop-blur-md px-space-md py-space-sm rounded-xl shadow-lg flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed-variant">
+<span class="material-symbols-outlined text-[24px] text-primary-container">pace</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-surface">Arriving in 14 mins</span>
+<span class="px-space-2xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-badge text-badge uppercase font-bold">On Time</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium">Estimated Handover at <strong class="text-on-surface">01:08 PM</strong></p>
+</div>
+</div>
+<div class="pointer-events-auto hidden sm:flex items-center gap-space-xs bg-surface-container-lowest/90 backdrop-blur-md px-space-sm py-1.5 rounded-full shadow-md text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+<span>Safe Express Delivery</span>
+</div>
+</div>
+<!-- Floating Map Control Dock -->
+<div class="absolute bottom-6 right-6 flex flex-col gap-space-xs z-30">
+<button class="w-11 h-11 rounded-xl bg-surface-container-lowest text-on-surface shadow-lg hover:bg-surface-container transition-all flex items-center justify-center" id="btn-recenter" title="Recenter to Rider">
+<span class="material-symbols-outlined text-[20px]">my_location</span>
+</button>
+<div class="bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden flex flex-col divide-y divide-surface-container">
+<button class="w-11 h-10 text-on-surface hover:bg-surface-container flex items-center justify-center transition-colors" title="Zoom in">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+<button class="w-11 h-10 text-on-surface hover:bg-surface-container flex items-center justify-center transition-colors" title="Zoom out">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+</div>
+<button class="w-11 h-11 rounded-xl bg-surface-container-lowest text-primary-container shadow-lg hover:bg-surface-container transition-all flex items-center justify-center" id="btn-traffic" title="Traffic Layer">
+<span class="material-symbols-outlined text-[20px]">traffic</span>
+</button>
+</div>
+<!-- Floating Street Status Pill -->
+<div class="absolute bottom-6 left-6 z-30 pointer-events-auto bg-surface-container-lowest/95 backdrop-blur-md px-space-md py-space-xs rounded-xl shadow-md flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">alt_route</span>
+<span class="font-body-sm text-body-sm font-semibold">Route: 100 Feet Rd → 5th Block Inner Ring</span>
+</div>
+</div>
+</section>
+<!-- RIGHT SIDEBAR (40% on desktop) -->
+<section class="lg:col-span-5 xl:col-span-5 flex flex-col gap-space-lg">
+<!-- 1. Live Order Status Header Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-sm">
+<div class="flex items-start justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-xs mb-1">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-secondary"></span>
+</span>
+<span class="font-label-md text-label-md font-extrabold uppercase tracking-wide text-secondary">On The Way</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg font-extrabold text-on-surface">Meghana Foods</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Order #SW-89421 • 2 gourmet items</p>
+</div>
+<div class="bg-surface-container-low px-space-sm py-space-xs rounded-xl text-right">
+<span class="font-badge text-badge uppercase text-on-surface-variant font-bold block">Status</span>
+<span class="font-label-md text-label-md font-bold text-primary-container">Dispatched</span>
+</div>
+</div>
+<!-- Vertical Step Tracker -->
+<div class="mt-space-xl relative pl-space-xl space-y-space-lg">
+<!-- Continuous line behind steps -->
+<div class="absolute left-3 top-2 bottom-3 w-0.5 bg-surface-container-highest"></div>
+<!-- Active Progress line up to Step 3 -->
+<div class="absolute left-3 top-2 h-[72%] w-0.5 bg-secondary"></div>
+<!-- Step 1: Confirmed -->
+<div class="relative flex items-start gap-space-md">
+<div class="absolute -left-space-xl w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px] font-bold">check</span>
+</div>
+<div class="flex-1 flex items-baseline justify-between">
+<div>
+<h2 class="font-label-md text-label-md font-bold text-on-surface">Order Confirmed</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Restaurant accepted your order</p>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">12:35 PM</span>
+</div>
+</div>
+<!-- Step 2: Prepared -->
+<div class="relative flex items-start gap-space-md">
+<div class="absolute -left-space-xl w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px] font-bold">check</span>
+</div>
+<div class="flex-1 flex items-baseline justify-between">
+<div>
+<h2 class="font-label-md text-label-md font-bold text-on-surface">Food Prepared</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Packed fresh &amp; sealed hygienically</p>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">12:48 PM</span>
+</div>
+</div>
+<!-- Step 3: Rider on the way (Active) -->
+<div class="relative flex items-start gap-space-md">
+<div class="absolute -left-space-xl w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md animate-pulse">
+<span class="material-symbols-outlined text-[14px]">two_wheeler</span>
+</div>
+<div class="flex-1 flex items-baseline justify-between">
+<div>
+<div class="flex items-center gap-space-xs">
+<h2 class="font-label-md text-label-md font-extrabold text-primary-container">Rider on the way</h2>
+<span class="px-1.5 py-0.2 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-badge text-badge uppercase font-bold">Live</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface font-medium">Ramesh is heading to your drop point</p>
+</div>
+<span class="font-body-sm text-body-sm text-primary font-bold">12:54 PM</span>
+</div>
+</div>
+<!-- Step 4: Delivered (Pending) -->
+<div class="relative flex items-start gap-space-md opacity-60">
+<div class="absolute -left-space-xl w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">home</span>
+</div>
+<div class="flex-1 flex items-baseline justify-between">
+<div>
+<h2 class="font-label-md text-label-md font-bold text-on-surface">Delivered to Doorstep</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Approximate handover at 01:08 PM</p>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pending</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 2. High-Visibility Delivery PIN Box -->
+<div class="bg-gradient-to-r from-primary-fixed to-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-md shrink-0">
+<span class="material-symbols-outlined text-[26px]">pin</span>
+</div>
+<div>
+<span class="font-badge text-badge font-extrabold uppercase tracking-wider text-on-primary-fixed-variant block">Delivery Verification PIN</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Share this secret PIN with the rider at your doorstep</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest px-space-lg py-space-xs rounded-xl shadow-md text-center shrink-0">
+<span class="font-headline-lg text-headline-lg font-mono tracking-widest font-black text-on-surface">4821</span>
+</div>
+</div>
+<!-- 3. Delivery Partner Profile Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-sm">
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover shadow-sm" data-alt="Portrait photo of a cheerful Indian male delivery driver named Ramesh wearing a bright orange uniform polo and warm friendly smile with Koramangala sunny city street blurred in background natural clean lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTuG1NB0bYC4269VlJ4SCnolBkyMRrZ_2UpDerLXgR2ZbcwAIp1WJCstow8aIDOjmudd8qhE0VqMzj6V_P8lW2zXUq7Rw_pgNHoW4MaE5aG-_gol5H1ikUETJxxUBgmfHm8YwPNLCE1V4exRr8LPJuit6jzj9-gbyucZEfbTMtpcW4hodByKk0kTv5t5CL8b4G8OwPVPwREnJYFVou7xDXfaDbJId1aFOIIjCEXKk"/>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[13px]">shield</span>
+</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Ramesh Kumar</h3>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-badge text-badge font-bold uppercase">Vaccinated</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<div class="flex items-center text-on-surface font-bold gap-0.5">
+<span class="material-symbols-outlined text-[14px] text-primary-container fill-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.9</span>
+</div>
+<span>•</span>
+<span>1,240+ completed trips</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-space-xs">
+<button class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary hover:text-on-secondary transition-all flex items-center justify-center shadow-sm" onclick="alert('Calling delivery partner Ramesh Kumar (+91 98450 XXXXX)...')" title="Call Delivery Partner">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+<button class="w-11 h-11 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-highest transition-all flex items-center justify-center shadow-sm" onclick="alert('Opening secure chat with Ramesh Kumar...')" title="Chat with Partner">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+</div>
+</div>
+<div class="pt-space-sm bg-surface-container-low/70 rounded-xl p-space-sm flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary-container">electric_moped</span>
+<span>Riding a green electric scooter • No-contact handover ready</span>
+</div>
+</div>
+<!-- 4. Delivery Address & Instructions Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">location_on</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Delivery Destination</span>
+<span class="font-badge text-badge px-2 py-0.5 bg-surface-container-highest text-on-surface rounded font-bold uppercase">Home</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium mt-1">Flat 402, Tower B, Prestige Acropolis</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">20th Main Rd, Koramangala 5th Block, Bengaluru, 560095</p>
+<div class="mt-space-sm flex items-center gap-space-xs text-on-surface bg-surface-container-low px-space-sm py-1.5 rounded-lg font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary-container">door_front</span>
+<span class="font-semibold">Drop Instruction:</span>
+<span class="text-on-surface-variant">Leave at door &amp; ring bell once</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 5. Collapsible Order Details & Receipt Breakdown -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-sm">
+<details class="group" open="">
+<summary class="flex items-center justify-between cursor-pointer list-none select-none">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary-container">receipt_long</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Order Items &amp; Receipt</h3>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-price-md text-price-md font-bold text-on-surface">₹672.50</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform group-open:rotate-180">expand_more</span>
+</div>
+</summary>
+<div class="pt-space-lg space-y-space-md">
+<!-- Dish 1 -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-xs">
+<!-- Non-Veg Symbol -->
+<div class="w-4 h-4 rounded-sm border-[1.5px] border-tertiary flex items-center justify-center mt-1 shrink-0">
+<div class="w-0 h-0 border-l-[3.5px] border-l-transparent border-r-[3.5px] border-r-transparent border-b-[6px] border-b-tertiary"></div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Meghana Special Chicken Biryani</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Quantity: 1 • Includes Raita &amp; Salan</p>
+</div>
+</div>
+<span class="font-price-md text-price-md text-on-surface font-semibold">₹380.00</span>
+</div>
+<!-- Dish 2 -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-xs">
+<!-- Non-Veg Symbol -->
+<div class="w-4 h-4 rounded-sm border-[1.5px] border-tertiary flex items-center justify-center mt-1 shrink-0">
+<div class="w-0 h-0 border-l-[3.5px] border-l-transparent border-r-[3.5px] border-r-transparent border-b-[6px] border-b-tertiary"></div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Boneless Chicken 65</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Quantity: 1 • Spicy Andhra style appetizer</p>
+</div>
+</div>
+<span class="font-price-md text-price-md text-on-surface font-semibold">₹240.00</span>
+</div>
+<!-- Bill Breakdown -->
+<div class="pt-space-md space-y-space-xs bg-surface-container-low p-space-md rounded-xl font-body-sm text-body-sm">
+<div class="flex justify-between text-on-surface-variant">
+<span>Item Total</span>
+<span class="font-mono">₹620.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Delivery Partner Fee</span>
+<span class="text-secondary font-semibold">FREE (CraveOne)</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Restaurant Packaging &amp; Taxes</span>
+<span class="font-mono">₹52.50</span>
+</div>
+<div class="flex justify-between items-center pt-space-xs text-on-surface font-bold">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md">Total Paid</span>
+<span class="bg-secondary-container text-on-secondary-container px-1.5 py-0.5 rounded font-badge text-badge uppercase font-bold">UPI Auto</span>
+</div>
+<span class="font-price-lg text-price-lg text-primary font-extrabold">₹672.50</span>
+</div>
+</div>
+</div>
+</details>
+</div>
+<!-- 6. Quick Help & Support Footer -->
+<div class="flex items-center justify-between p-space-md bg-surface-container-low rounded-xl text-on-surface-variant font-body-sm text-body-sm">
+<a class="flex items-center gap-space-xs hover:text-primary transition-colors font-medium" href="#">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>Need Help with Order?</span>
+</a>
+<span class="text-outline-variant">•</span>
+<a class="flex items-center gap-space-xs hover:text-tertiary transition-colors font-medium" href="#">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+<span>Cancellation Policy</span>
+</a>
+<span class="text-outline-variant">•</span>
+<button class="flex items-center gap-space-xs hover:text-on-surface transition-colors font-medium" onclick="navigator.clipboard.writeText(window.location.href); alert('Order tracking link copied!');">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span>Share Status</span>
+</button>
+</div>
+</section>
+</div>
+</div>
+<script>
+    (function initTrackingMicroInteractions() {
+      const recenterBtn = document.getElementById('btn-recenter');
+      if (recenterBtn) {
+        recenterBtn.addEventListener('click', () => {
+          recenterBtn.classList.add('bg-primary-fixed');
+          setTimeout(() => recenterBtn.classList.remove('bg-primary-fixed'), 400);
+        });
+      }
+
+      const trafficBtn = document.getElementById('btn-traffic');
+      if (trafficBtn) {
+        let active = true;
+        trafficBtn.addEventListener('click', () => {
+          active = !active;
+          trafficBtn.style.color = active ? '#fc8019' : '#8b7264';
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-auto"><div class="max-w-7xl mx-auto px-margin-expanded py-space-4xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-2xl pb-space-3xl border-b border-outline-variant/30"><div class="lg:col-span-2 space-y-space-md"><div class="flex items-center gap-space-xs"><div class="w-9 h-9 rounded-xl bg-primary-container flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[20px]">lunch_dining</span></div><span class="font-headline-md text-headline-md tracking-tight font-extrabold text-on-surface">Crave<span class="text-primary-container">Hub</span></span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Taste delivered lightning-fast. Explore premier restaurants, gourmet kitchens, and everyday bites curated fresh for your craving.</p><div class="flex items-center gap-space-sm pt-space-xs"><div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-md py-space-xs rounded-lg shadow-sm cursor-pointer hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-on-surface text-[22px]">phone_iphone</span><div class="text-left"><p class="font-badge text-badge text-on-surface-variant uppercase">Download on</p><p class="font-label-sm text-label-sm text-on-surface font-bold">App Store</p></div></div><div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-md py-space-xs rounded-lg shadow-sm cursor-pointer hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-on-surface text-[22px]">shop</span><div class="text-left"><p class="font-badge text-badge text-on-surface-variant uppercase">Get it on</p><p class="font-label-sm text-label-sm text-on-surface font-bold">Google Play</p></div></div></div></div><div class="space-y-space-sm"><h4 class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-surface">Company</h4><ul class="space-y-space-xs font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">About CraveHub</a></li><li><a class="hover:text-primary transition-colors" href="#">Careers</a></li><li><a class="hover:text-primary transition-colors" href="#">Team &amp; Culture</a></li><li><a class="hover:text-primary transition-colors" href="#">CraveHub One</a></li><li><a class="hover:text-primary transition-colors" href="#">InstaMart Daily</a></li></ul></div><div class="space-y-space-sm"><h4 class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-surface">Contact &amp; Legal</h4><ul class="space-y-space-xs font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li><li><a class="hover:text-primary transition-colors" href="#">Partner with us</a></li><li><a class="hover:text-primary transition-colors" href="#">Ride with Crave</a></li><li><a class="hover:text-primary transition-colors" href="#">Terms &amp; Conditions</a></li><li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li></ul></div><div class="space-y-space-sm"><h4 class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-surface">We Deliver To</h4><ul class="space-y-space-xs font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Bengaluru</a></li><li><a class="hover:text-primary transition-colors" href="#">Mumbai</a></li><li><a class="hover:text-primary transition-colors" href="#">Hyderabad</a></li><li><a class="hover:text-primary transition-colors" href="#">Delhi NCR</a></li><li><a class="hover:text-primary transition-colors font-semibold text-primary" href="#">+ 680 more cities</a></li></ul></div></div><div class="pt-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant"><p>© 2025 CraveHub Technologies India Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" href="#">Security</a><a class="hover:text-on-surface transition-colors" href="#">Cookie Preferences</a><a class="hover:text-on-surface transition-colors" href="#">FSSAI License</a></div></div></div></footer></body></html>
